@@ -67,6 +67,7 @@ public class OrderProcessor
  
     private bool IsValidOrder(Order order) 
     { 
+        // TODO: Fix the logic
         return order.Items?.Count > 0 && order.TotalAmount > 0; 
     } 
  
